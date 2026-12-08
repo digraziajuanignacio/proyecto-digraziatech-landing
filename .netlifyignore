@@ -1,0 +1,8 @@
+Certificados/
+Fotos/
+Videos/
+node_modules/
+.next/
+.git/
+.netlify/
+design-system/
