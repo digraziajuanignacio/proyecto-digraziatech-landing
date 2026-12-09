@@ -43,7 +43,7 @@ export function BeforeAfterSection({
 
           {/* Selector táctil de caso */}
           <div
-            className="inline-flex flex-wrap gap-1.5 rounded-2xl border border-[#dfddd5] bg-white p-1.5"
+            className="no-scrollbar flex max-w-full flex-nowrap gap-1 overflow-x-auto rounded-2xl border border-[#dfddd5] bg-white p-1.5"
             role="tablist"
             aria-label="Elegir ejemplo de antes y después"
           >
@@ -56,7 +56,7 @@ export function BeforeAfterSection({
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => handleSelectTab(item.id)}
-                  className={`min-h-[38px] cursor-pointer rounded-xl px-3.5 py-1.5 text-xs font-semibold transition sm:text-[13px] ${
+                  className={`min-h-[38px] shrink-0 cursor-pointer whitespace-nowrap rounded-xl px-3.5 py-1.5 text-xs font-semibold transition sm:text-[13px] ${
                     isActive
                       ? "bg-[#141517] text-white shadow-xs"
                       : "text-[#525459] hover:bg-[#f5f4f0] hover:text-[#141517]"

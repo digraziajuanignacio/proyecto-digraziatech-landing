@@ -160,13 +160,13 @@ export function HowItWorksAndCredentials() {
               </span>
             </div>
 
-            <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {complementaryCerts.map((cert) => (
                 <button
                   key={cert.id}
                   type="button"
                   onClick={() => setSelectedCert(cert)}
-                  className="group flex min-h-[68px] cursor-pointer items-center gap-3.5 rounded-2xl border border-[#eceae3] bg-[#faf9f6] p-3 text-left transition hover:border-[#141517] hover:bg-white"
+                  className="group flex min-h-[68px] w-full min-w-0 cursor-pointer items-center gap-3.5 rounded-2xl border border-[#eceae3] bg-[#faf9f6] p-3 text-left transition hover:border-[#141517] hover:bg-white"
                 >
                   <div className="relative h-12 w-16 shrink-0 overflow-hidden rounded-lg border border-[#dfddd5] bg-white">
                     <Image

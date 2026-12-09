@@ -63,9 +63,9 @@ export function HeroSection({ onJumpToQuote }: HeroSectionProps) {
             </p>
 
             {/* Acciones táctiles principales */}
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a href="#servicios" className="btn-graphite">
-                <span>Elegir qué necesita mi compu</span>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+              <a href="#servicios" className="btn-graphite btn-hero">
+                <span>Elegir mi servicio</span>
                 <span className="btn-icon-cap" aria-hidden="true">
                   <ArrowDownRight className="h-4 w-4" />
                 </span>
@@ -74,7 +74,7 @@ export function HeroSection({ onJumpToQuote }: HeroSectionProps) {
               <button
                 type="button"
                 onClick={onJumpToQuote}
-                className="btn-primary"
+                className="btn-primary btn-hero"
               >
                 <span>Hablar por WhatsApp</span>
                 <span className="btn-icon-cap" aria-hidden="true">

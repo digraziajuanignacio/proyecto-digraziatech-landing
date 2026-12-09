@@ -171,21 +171,21 @@ export function PortfolioAndVideosSection({
           ))}
         </div>
 
-        {/* Bloque Estudio en Grafito Mate para los 2 Videos Reales de Arranque */}
+        {/* Bloque cálido arena para los 2 Videos Reales de Arranque */}
         <div
           id="videos"
-          className="mt-16 rounded-[28px] bg-[#141517] p-6 text-[#faf9f6] sm:p-10"
+          className="mt-16 rounded-[28px] border border-[#dcd7ca] bg-[#e9e5db] p-6 text-[#141517] sm:p-10"
         >
-          <div className="flex flex-col justify-between gap-4 border-b border-white/10 pb-7 md:flex-row md:items-end">
+          <div className="flex flex-col justify-between gap-4 border-b border-[#d6d1c3] pb-7 md:flex-row md:items-end">
             <div className="max-w-xl">
-              <p className="font-mono text-xs uppercase tracking-wider text-[#a1a3a8]">
+              <p className="font-mono text-xs uppercase tracking-wider text-[#525459]">
                 Videos sin cortes ni aceleración
               </p>
-              <h3 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              <h3 className="mt-2 text-2xl font-bold tracking-tight text-[#141517] sm:text-3xl">
                 Velocidad real de encendido después del servicio
               </h3>
             </div>
-            <p className="max-w-sm text-sm text-[#a1a3a8]">
+            <p className="max-w-sm text-sm text-[#525459]">
               Dos casos reales grabados en el taller para que veas cómo responde
               el equipo al prenderlo.
             </p>
@@ -195,9 +195,9 @@ export function PortfolioAndVideosSection({
             {videoShowcases.map((vid) => (
               <div
                 key={vid.id}
-                className="flex flex-col overflow-hidden rounded-2xl border border-white/12 bg-[#1c1e21]"
+                className="flex flex-col overflow-hidden rounded-2xl border border-[#dcd7ca] bg-white shadow-[0_1px_2px_rgba(20,21,23,0.04),0_10px_28px_-12px_rgba(20,21,23,0.08)]"
               >
-                <div className="relative aspect-video bg-black">
+                <div className="relative aspect-video bg-[#2b2926]">
                   <video
                     controls
                     playsInline
@@ -213,23 +213,23 @@ export function PortfolioAndVideosSection({
                 <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="font-mono text-xs text-[#a1a3a8]">
+                      <span className="font-mono text-xs text-[#525459]">
                         {vid.badge}
                       </span>
-                      <span className="rounded-md bg-[#15803D]/25 px-2.5 py-1 font-mono text-xs font-semibold text-[#86efac] tabular-nums">
+                      <span className="rounded-md border border-[#bbf7d0] bg-[#eefbf2] px-2.5 py-1 font-mono text-xs font-semibold text-[#15803D] tabular-nums">
                         {vid.highlightMetric}
                       </span>
                     </div>
 
-                    <h4 className="mt-3 text-lg font-bold text-white">
+                    <h4 className="mt-3 text-lg font-bold text-[#141517]">
                       {vid.title}
                     </h4>
-                    <p className="mt-2 text-sm leading-relaxed text-[#b4b6bb]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#525459]">
                       {vid.description}
                     </p>
                   </div>
 
-                  <div className="mt-5 border-t border-white/10 pt-4">
+                  <div className="mt-5 border-t border-[#eceae3] pt-4">
                     <button
                       type="button"
                       onClick={() => onSelectServiceAndQuote(vid.serviceId)}

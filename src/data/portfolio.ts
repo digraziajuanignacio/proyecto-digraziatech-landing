@@ -55,7 +55,7 @@ export interface VideoShowcase {
 export const beforeAfterComparisons: BeforeAfterComparison[] = [
   {
     id: "cpu-notebook",
-    tabLabel: "Velocidad Notebook (100% → 6%)",
+    tabLabel: "Velocidad notebook",
     categoryBadge: "Optimización Real · Medida en Administrador de Tareas",
     title: "De una notebook imposible de usar a fluida y liviana",
     subtitle:
@@ -75,7 +75,7 @@ export const beforeAfterComparisons: BeforeAfterComparison[] = [
   },
   {
     id: "limpieza-pc-intel",
-    tabLabel: "Limpieza Extrema PC Intel",
+    tabLabel: "Limpieza PC Intel",
     categoryBadge: "Mantenimiento Preventivo · Hardware Real",
     title: "Disipador tapado por polvo vs. interior impecable",
     subtitle:
