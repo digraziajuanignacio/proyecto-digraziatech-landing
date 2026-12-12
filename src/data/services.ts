@@ -44,10 +44,11 @@ export const servicesCatalog: ServiceItem[] = [
       "Desarmamos y sacamos todo el polvo acumulado en ventiladores y renovamos la pasta térmica para que trabaje fresca y silenciosa.",
     whatsappLabel: "Limpieza profunda de componentes + cambio de pasta térmica",
     bentoSpan: "wide",
-    bentoImage: "/media/trabajos/limpieza-ryzen/06-gabinete-limpio.webp",
-    bentoImageAlt: "Interior de PC completamente limpio y ordenado en el taller",
-    bentoMetric: "Fotos reales del antes y después",
-    relatedCaseId: "limpieza-ryzen",
+    bentoImage: "/media/trabajos/limpieza-pasta-i5/06-pasta-termica-nueva.webp",
+    bentoImageAlt:
+      "Placa madre limpia con pasta térmica nueva aplicada sobre procesador Intel Core i5",
+    bentoMetric: "Último trabajo · Antes y después",
+    relatedCaseId: "limpieza-pasta-i5",
   },
   {
     id: "optimizacion-rendimiento",
@@ -98,10 +99,11 @@ export const servicesCatalog: ServiceItem[] = [
       "Dejamos Windows liviano, Word, Excel, lector PDF, navegadores y tus programas habituales listos para encender y usar.",
     whatsappLabel: "Instalación de Windows optimizado, Office y programas",
     bentoSpan: "wide",
-    bentoImage: "/media/trabajos/windows-optimizado/01-apps-office.webp",
-    bentoImageAlt: "Monitor con Windows optimizado, Microsoft Office y aplicaciones instaladas",
+    bentoImage: "/media/trabajos/formateo-backup/04-instalacion-office.webp",
+    bentoImageAlt:
+      "Instalación limpia de Microsoft Office, navegador Chrome y lector PDF",
     bentoMetric: "Sistema liviano + programas listos",
-    relatedCaseId: "windows-optimizado",
+    relatedCaseId: "formateo-backup",
   },
   {
     id: "recuperacion-usuario-clave",
@@ -134,8 +136,9 @@ export const servicesCatalog: ServiceItem[] = [
       "Cambiar un disco viejo por un SSD multiplica la velocidad por diez y cuesta mucho menos que comprar una computadora nueva.",
     whatsappLabel: "Upgrade de hardware (SSD / RAM) o diagnóstico técnico de falla",
     bentoSpan: "third",
-    bentoImage: "/media/trabajos/limpieza-ryzen/09-discos-listos.webp",
-    bentoImageAlt: "Sistema instalado sobre disco sólido SSD rápido",
+    bentoImage: "/media/trabajos/limpieza-ryzen/06-gabinete-limpio.webp",
+    bentoImageAlt:
+      "Interior de PC con disco sólido SSD Kingston, memoria HyperX y disco rígido instalados",
     bentoMetric: "Arranque en ~11 segundos",
     relatedCaseId: "limpieza-ryzen",
   },

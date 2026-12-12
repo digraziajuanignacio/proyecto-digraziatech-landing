@@ -18,7 +18,7 @@ interface PortfolioAndVideosSectionProps {
 type CaseFilter = "todos" | "hardware" | "optimizacion" | "datos";
 
 const CASE_FILTERS: { id: CaseFilter; label: string }[] = [
-  { id: "todos", label: "Todos (5)" },
+  { id: "todos", label: `Todos (${portfolioCases.length})` },
   { id: "hardware", label: "Limpieza" },
   { id: "optimizacion", label: "Velocidad" },
   { id: "datos", label: "Backup y Acceso" },
@@ -131,7 +131,9 @@ export function PortfolioAndVideosSection({
                   {item.shortTag}
                 </span>
                 <span className="absolute bottom-3 left-3.5 font-mono text-xs font-medium text-white">
-                  {item.photos.length} fotos reales →
+                  {item.photos.length === 1
+                    ? "1 foto real →"
+                    : `${item.photos.length} fotos reales →`}
                 </span>
               </button>
 
@@ -154,7 +156,9 @@ export function PortfolioAndVideosSection({
                     onClick={() => onOpenCaseModal(item.id)}
                     className="btn-secondary flex-1 !min-h-[42px] !px-3 !py-2 !text-xs"
                   >
-                    Ver paso a paso ({item.photos.length})
+                    {item.photos.length === 1
+                      ? "Ver captura (1)"
+                      : `Ver paso a paso (${item.photos.length})`}
                   </button>
                   <button
                     type="button"

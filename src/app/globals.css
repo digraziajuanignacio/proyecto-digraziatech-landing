@@ -248,6 +248,30 @@ h4,
   display: none;
 }
 
+/* Integración sobria del mapa Leaflet con la paleta piedra */
+.leaflet-container {
+  font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  background-color: #eceae3;
+}
+
+.floresta-map .leaflet-tile-pane {
+  filter: saturate(0.72) contrast(0.96) brightness(1.02);
+}
+
+.leaflet-control-attribution {
+  background: rgba(250, 249, 246, 0.88) !important;
+  color: #525459 !important;
+  font-size: 10px !important;
+  line-height: 1.3 !important;
+  padding: 2px 6px !important;
+  border-top-left-radius: 6px;
+  max-width: 100%;
+}
+
+.leaflet-control-attribution a {
+  color: #141517 !important;
+}
+
 /* Cápsula interna para íconos en botones táctiles */
 .btn-icon-cap {
   display: inline-flex;

@@ -71,6 +71,22 @@ export const brandConfig = {
         "Parque Avellaneda",
         "Caballito",
       ],
+      map: {
+        centerLat: -34.6281,
+        centerLng: -58.4838,
+        defaultZoom: 14,
+        approxRadiusMeters: 850,
+        areaBadge: "Zona aproximada · Floresta, CABA",
+        privacyNote:
+          "Mostramos solo el radio del barrio como referencia. La dirección exacta se comparte por WhatsApp al coordinar tu turno.",
+        googleMapsAreaUrl:
+          "https://www.google.com/maps/place/Floresta,+Cdad.+Aut%C3%B3noma+de+Buenos+Aires/@-34.6281,-58.4838,14z",
+        landmarks: [
+          "Referencia cerca de Av. Rivadavia y Av. Segurola",
+          "A minutos de Estación Floresta (Tren Sarmiento)",
+          "Accesos rápidos por Av. Gaona, Juan B. Justo y Directorio",
+        ],
+      },
     },
     availability: "Consultas y turnos por WhatsApp Business · Respuesta rápida",
   },

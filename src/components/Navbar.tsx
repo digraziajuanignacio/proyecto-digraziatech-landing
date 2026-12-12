@@ -32,10 +32,13 @@ export function Navbar({ selectedCount, onJumpToQuote }: NavbarProps) {
               aria-hidden="true"
             />
 
-            <span className="hidden items-center gap-1.5 text-xs font-medium text-[#525459] lg:inline-flex">
+            <a
+              href="#ubicacion"
+              className="hidden items-center gap-1.5 text-xs font-medium text-[#525459] underline-offset-4 transition hover:text-[#141517] hover:underline lg:inline-flex"
+            >
               <MapPin className="h-3.5 w-3.5 text-[#15803D]" aria-hidden="true" />
               <span>{brandConfig.contact.location.shortLabel}</span>
-            </span>
+            </a>
           </div>
 
           {/* Centro: Pista segmentada tipo dock */}
@@ -111,12 +114,19 @@ export function Navbar({ selectedCount, onJumpToQuote }: NavbarProps) {
         {/* Menú desplegable móvil flotante */}
         {mobileOpen && (
           <div className="mt-2 overflow-hidden rounded-2xl border border-[#dfddd5] bg-white p-3 shadow-xl md:hidden">
-            <div className="mb-2 flex items-center gap-1.5 border-b border-[#eceae3] px-3 pb-2.5 text-xs text-[#525459]">
-              <span className="h-2 w-2 rounded-full bg-[#15803D]" />
-              <span>
-                Atención en {brandConfig.contact.location.shortLabel} y soporte remoto
+            <a
+              href="#ubicacion"
+              onClick={() => setMobileOpen(false)}
+              className="mb-2 flex items-center justify-between gap-2 border-b border-[#eceae3] px-3 pb-2.5 text-xs text-[#525459] transition hover:text-[#141517]"
+            >
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2 w-2 rounded-full bg-[#15803D]" />
+                <span>
+                  Atención en {brandConfig.contact.location.shortLabel} y soporte remoto
+                </span>
               </span>
-            </div>
+              <span className="font-semibold text-[#15803D]">Ver mapa</span>
+            </a>
 
             <nav className="flex flex-col gap-1" aria-label="Menú móvil">
               {brandConfig.navigation.map((item) => (

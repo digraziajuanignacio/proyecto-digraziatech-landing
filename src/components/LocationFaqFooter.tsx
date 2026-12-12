@@ -21,7 +21,7 @@ export function LocationFaqFooter({ onJumpToQuote }: LocationFaqFooterProps) {
       <section className="border-t border-[#dfddd5] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
-            {/* Zona de atención */}
+            {/* Contacto directo y modalidad de atención */}
             <div className="lg:col-span-7">
               <div className="inline-flex items-center gap-1.5 font-mono text-xs font-medium uppercase tracking-wider text-[#525459]">
                 <MapPin className="h-3.5 w-3.5 text-[#15803D]" aria-hidden="true" />
@@ -29,7 +29,7 @@ export function LocationFaqFooter({ onJumpToQuote }: LocationFaqFooterProps) {
               </div>
 
               <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#141517] sm:text-4xl">
-                Taller en Floresta y atención remota
+                Contacto directo y atención remota
               </h2>
               <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-[#525459]">
                 Recibimos equipos con turno coordinado en Floresta, Capital
@@ -39,19 +39,12 @@ export function LocationFaqFooter({ onJumpToQuote }: LocationFaqFooterProps) {
               </p>
 
               <div className="mt-6">
-                <p className="text-xs font-semibold text-[#525459]">
-                  Barrios cercanos habituales:
-                </p>
-                <div className="mt-2.5 flex flex-wrap gap-1.5">
-                  {brandConfig.contact.location.nearbyZones.map((zone) => (
-                    <span
-                      key={zone}
-                      className="rounded-lg border border-[#dfddd5] bg-[#faf9f6] px-3 py-1 text-xs font-medium text-[#141517]"
-                    >
-                      {zone}
-                    </span>
-                  ))}
-                </div>
+                <a
+                  href="#ubicacion"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#15803D] underline decoration-[#bbf7d0] underline-offset-4 transition hover:text-[#141517] hover:decoration-[#141517]"
+                >
+                  <span>Ver mapa de zona en Floresta ↑</span>
+                </a>
               </div>
             </div>
 

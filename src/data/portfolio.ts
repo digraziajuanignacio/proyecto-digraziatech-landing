@@ -74,21 +74,22 @@ export const beforeAfterComparisons: BeforeAfterComparison[] = [
     relatedServiceId: "optimizacion-rendimiento",
   },
   {
-    id: "limpieza-pc-intel",
-    tabLabel: "Limpieza PC Intel",
-    categoryBadge: "Mantenimiento Preventivo · Hardware Real",
-    title: "Disipador tapado por polvo vs. interior impecable",
+    id: "limpieza-pasta-i5",
+    tabLabel: "Pasta térmica i5",
+    categoryBadge: "Mantenimiento Profundo · Hardware Real",
+    title: "Pasta térmica reseca y polvo vs. placa limpia y fresca",
     subtitle:
-      "Cuando el polvo forma una capa sólida sobre el disipador y la pasta térmica se seca, el procesador recalienta y baja su velocidad para protegerse. Mirá el antes y el después real.",
-    equipment: "PC de escritorio Intel LGA 1150 · Motherboard ECS · Fuente EXO",
-    beforeImage: "/media/trabajos/recuperacion-limpieza/01-interior-polvo.webp",
-    afterImage: "/media/trabajos/recuperacion-limpieza/04-interior-limpio.webp",
-    beforeLabel: "ANTES · Polvo acumulado y pasta seca",
-    afterLabel: "DESPUÉS · Limpia + pasta térmica nueva",
+      "Desarme completo del disipador obstruido, limpieza profunda de placa madre, memorias RAM y gabinete, renovación de pasta térmica sobre el Intel Core i5 y prueba térmica final en HWMonitor.",
+    equipment: "PC Intel Core i5-4460 · 16 GB RAM Kingston · SSD 256 GB + HDD 500 GB",
+    beforeImage: "/media/trabajos/limpieza-pasta-i5/03-pasta-seca-antes.webp",
+    afterImage: "/media/trabajos/limpieza-pasta-i5/06-pasta-termica-nueva.webp",
+    beforeLabel: "ANTES · Pasta reseca y polvo en socket",
+    afterLabel: "DESPUÉS · Placa limpia + pasta térmica nueva",
     metrics: [
-      { label: "Flujo de aire", before: "Obstruido", after: "100% libre", highlight: "Menos ruido" },
-      { label: "Pasta térmica", before: "Reseca", after: "Renovada", highlight: "Menor temp." },
-      { label: "Usuario Windows", before: "Bloqueado", after: "Recuperado", highlight: "0 datos perdidos" },
+      { label: "Pasta térmica", before: "Reseca", after: "Renovada", highlight: "Mejor transferencia" },
+      { label: "Polvo interno", before: "Acumulado", after: "0% limpio", highlight: "Flujo libre" },
+      { label: "Temperatura CPU", before: "Alta", after: "36–39 °C", highlight: "HWMonitor" },
+      { label: "Ventilador CPU", before: "Exigido", after: "~1030 RPM", highlight: "Silencioso" },
     ],
     relatedServiceId: "limpieza-pasta-termica",
   },
@@ -115,6 +116,66 @@ export const beforeAfterComparisons: BeforeAfterComparison[] = [
 
 export const portfolioCases: PortfolioCase[] = [
   {
+    id: "limpieza-pasta-i5",
+    title: "Limpieza Profunda, Pasta Térmica y Control Térmico · PC Intel i5",
+    shortTag: "Último trabajo",
+    date: "Reciente",
+    equipment: "PC Intel Core i5-4460 · Motherboard ECS H81 · 16 GB Kingston DDR3 · SSD 256 GB",
+    category: "hardware",
+    summary:
+      "Servicio integral en una PC saturada de polvo compacto en disipador, placa madre, memorias RAM y piso del gabinete. Se limpió componente por componente, se renovó la pasta térmica y se verificaron temperaturas estables entre 36 y 39 °C.",
+    results: [
+      "Disipador Intel con núcleo de cobre y ventilador descontaminados a cero",
+      "Pasta térmica reseca reemplazada sobre procesador Intel Core i5-4460",
+      "Limpieza individual de los 2 módulos Kingston DDR3 (16 GB), placa y SSD",
+      "Control térmico verificado en HWMonitor: CPU 36–39 °C en reposo / 46 °C máx",
+    ],
+    coverImage: "/media/trabajos/limpieza-pasta-i5/07-interior-limpio.webp",
+    serviceId: "limpieza-pasta-termica",
+    photos: [
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/01-interior-polvo.webp",
+        caption: "Antes: interior completo con capa gruesa de polvo en gabinete, cooler y SSD Kingston",
+        stage: "antes",
+      },
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/02-cooler-polvo.webp",
+        caption: "Antes: detalle del disipador Intel y placa madre ECS H81 cargados de polvo",
+        stage: "antes",
+      },
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/04-disipador-tapado.webp",
+        caption: "Desarme del cooler: bloque radial de aluminio con núcleo de cobre obstruido por pelusa",
+        stage: "proceso",
+      },
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/03-pasta-seca-antes.webp",
+        caption: "Antes: pasta térmica vieja completamente reseca y suciedad alrededor del socket LGA 1150",
+        stage: "antes",
+      },
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/05-ram-limpias.webp",
+        caption: "Limpieza individual de los 2 módulos de memoria Kingston DDR3 (16 GB)",
+        stage: "proceso",
+      },
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/06-pasta-termica-nueva.webp",
+        caption: "Después de limpiar la placa: pasta térmica nueva aplicada sobre el Intel Core i5",
+        stage: "proceso",
+      },
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/07-interior-limpio.webp",
+        caption: "Después: gabinete impecable, cooler limpio, SSD Kingston y placa relucientes",
+        stage: "despues",
+      },
+      {
+        src: "/media/trabajos/limpieza-pasta-i5/08-temperaturas-hwmonitor.webp",
+        caption: "Control final en HWMonitor: Intel Core i5-4460 entre 36 y 39 °C en reposo (46 °C máx.)",
+        stage: "despues",
+      },
+    ],
+  },
+  {
     id: "limpieza-ryzen",
     title: "Limpieza Profunda, Pasta Térmica y Optimización Completa",
     shortTag: "Hardware + Velocidad",
@@ -122,7 +183,7 @@ export const portfolioCases: PortfolioCase[] = [
     equipment: "PC AMD Ryzen 3 3200G · Gigabyte A320M · SSD 240 GB + HDD 500 GB",
     category: "hardware",
     summary:
-      "Desarme completo del cooler y filtros inferiores obstruidos por polvo, cambio de pasta térmica sobre el procesador Ryzen, actualización de drivers y optimización de Windows sobre SSD.",
+      "Desarme completo del cooler y disipador de aluminio obstruidos por polvo, cambio de pasta térmica sobre el procesador Ryzen, actualización de drivers y optimización de Windows sobre SSD.",
     results: [
       "Cooler y disipador de aluminio limpios a cero",
       "Pasta térmica renovada y gabinete ordenado",
@@ -135,11 +196,6 @@ export const portfolioCases: PortfolioCase[] = [
       {
         src: "/media/trabajos/limpieza-ryzen/01-cooler-polvo.webp",
         caption: "Antes: disipador y ventilador saturados de polvo compacto",
-        stage: "antes",
-      },
-      {
-        src: "/media/trabajos/limpieza-ryzen/05-filtro-polvo.webp",
-        caption: "Antes: filtro inferior de la fuente tapado impidiendo el ingreso de aire",
         stage: "antes",
       },
       {
@@ -160,21 +216,6 @@ export const portfolioCases: PortfolioCase[] = [
       {
         src: "/media/trabajos/limpieza-ryzen/06-gabinete-limpio.webp",
         caption: "Resultado final: interior limpio, ordenado y con flujo de aire óptimo",
-        stage: "despues",
-      },
-      {
-        src: "/media/trabajos/limpieza-ryzen/07-drivers.webp",
-        caption: "Instalación y actualización de controladores del sistema",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/limpieza-ryzen/08-optimizacion.webp",
-        caption: "Ajustes de optimización e instalación de apps útiles",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/limpieza-ryzen/09-discos-listos.webp",
-        caption: "Sistema limpio instalado en SSD (C:) + disco de archivos (D:) listo",
         stage: "despues",
       },
     ],
@@ -212,66 +253,6 @@ export const portfolioCases: PortfolioCase[] = [
         caption: "Diagnóstico S.M.A.R.T. con CrystalDiskInfo: disco en estado Bueno (45 °C)",
         stage: "proceso",
       },
-      {
-        src: "/media/trabajos/optimizacion-notebook/04-limpieza-sistema.webp",
-        caption: "Limpieza de registro, temporales y programas de inicio",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/optimizacion-notebook/05-instalacion-windows.webp",
-        caption: "Instalación limpia de Windows liviano adaptado al hardware",
-        stage: "proceso",
-      },
-    ],
-  },
-  {
-    id: "recuperacion-limpieza",
-    title: "Limpieza Interna + Recuperación de Usuario y Contraseña",
-    shortTag: "Acceso Recuperado",
-    date: "Feb 2025",
-    equipment: "PC Intel LGA 1150 · Motherboard ECS H81H3-M4",
-    category: "datos",
-    summary:
-      "El cliente no podía ingresar a su usuario de Windows y la PC tenía años de polvo bloqueando la refrigeración. Se limpió todo a fondo, se renovó la pasta térmica y se recuperó el acceso sin perder datos.",
-    results: [
-      "Acceso a la cuenta de Windows recuperado sin formatear",
-      "Disipador Intel y gabinete completamente descontaminados",
-      "Pasta térmica nueva aplicada sobre el procesador",
-      "Todos los archivos personales conservados intactos",
-    ],
-    coverImage: "/media/trabajos/recuperacion-limpieza/04-interior-limpio.webp",
-    serviceId: "recuperacion-usuario-clave",
-    photos: [
-      {
-        src: "/media/trabajos/recuperacion-limpieza/01-interior-polvo.webp",
-        caption: "Antes: disipador Intel cubierto por una gruesa capa de polvo",
-        stage: "antes",
-      },
-      {
-        src: "/media/trabajos/recuperacion-limpieza/02-cooler-limpio.webp",
-        caption: "Desarme y limpieza total del ventilador y bloque de aluminio",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/recuperacion-limpieza/03-pasta-termica.webp",
-        caption: "Renovación de pasta térmica sobre el procesador Intel",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/recuperacion-limpieza/04-interior-limpio.webp",
-        caption: "Después: equipo rearmado, limpio y listo para operar fresco",
-        stage: "despues",
-      },
-      {
-        src: "/media/trabajos/recuperacion-limpieza/05-registro-sistema.webp",
-        caption: "Intervención técnica desde entorno WinPE para restaurar acceso",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/recuperacion-limpieza/06-desbloqueo-usuario.webp",
-        caption: "Desbloqueo y conversión segura de cuenta a usuario local sin borrar archivos",
-        stage: "despues",
-      },
     ],
   },
   {
@@ -303,58 +284,32 @@ export const portfolioCases: PortfolioCase[] = [
         stage: "proceso",
       },
       {
-        src: "/media/trabajos/formateo-backup/03-instalacion-windows.webp",
-        caption: "Instalación limpia de Windows desde cero",
-        stage: "proceso",
-      },
-      {
         src: "/media/trabajos/formateo-backup/04-instalacion-office.webp",
         caption: "Instalación del paquete Microsoft Office, Chrome y lector PDF",
-        stage: "despues",
-      },
-      {
-        src: "/media/trabajos/formateo-backup/05-office-activado.webp",
-        caption: "Paquete Office verificado y listo para trabajar",
         stage: "despues",
       },
     ],
   },
   {
-    id: "windows-optimizado",
-    title: "Windows 10 Pro Optimizado + Paquete de Estudio y Gaming",
-    shortTag: "Windows + Apps",
-    date: "Nov 2024",
-    equipment: "PC de escritorio Intel · Motherboard Gigabyte Ultra Durable",
-    category: "optimizacion",
+    id: "recuperacion-limpieza",
+    title: "Recuperación de Usuario y Contraseña de Windows sin Perder Datos",
+    shortTag: "Acceso Recuperado",
+    date: "Feb 2025",
+    equipment: "PC de escritorio con cuenta Microsoft / Windows bloqueada",
+    category: "datos",
     summary:
-      "Puesta a punto integral: chequeo de hardware, instalación de Windows 10 Pro ajustado sin telemetría ni procesos pesados, y entrega lista con Office, Chrome, Steam, Discord y Spotify.",
+      "El cliente no podía ingresar a su usuario de Windows y necesitaba conservar todos sus archivos. Se intervino el acceso desde entorno técnico para desbloquear la cuenta y convertirla de forma segura sin formatear.",
     results: [
-      "Windows 10 Pro optimizado para baja latencia y fluidez",
-      "Telemetría y servicios basura desactivados",
-      "Entregada con Office + apps de uso diario y juegos instaladas",
-      "Verificación física interna del equipo",
+      "Acceso a la cuenta de Windows recuperado sin formatear",
+      "Desbloqueo y conversión segura a usuario local",
+      "Todos los archivos personales conservados intactos",
     ],
-    coverImage: "/media/trabajos/windows-optimizado/01-apps-office.webp",
-    serviceId: "windows-office-apps",
+    coverImage: "/media/trabajos/recuperacion-limpieza/06-desbloqueo-usuario.webp",
+    serviceId: "recuperacion-usuario-clave",
     photos: [
       {
-        src: "/media/trabajos/windows-optimizado/04-gabinete-interno.webp",
-        caption: "Revisión física del gabinete y componentes Intel / Gigabyte",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/windows-optimizado/02-inspeccion-hardware.webp",
-        caption: "Inspección de hardware y preparación del entorno de sistema",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/windows-optimizado/03-optimizador-win10.webp",
-        caption: "Ajustes avanzados de rendimiento y privacidad en Windows 10 Pro",
-        stage: "proceso",
-      },
-      {
-        src: "/media/trabajos/windows-optimizado/01-apps-office.webp",
-        caption: "Equipo listo con Microsoft Office, Chrome, Steam, Discord y Spotify",
+        src: "/media/trabajos/recuperacion-limpieza/06-desbloqueo-usuario.webp",
+        caption: "Desbloqueo y conversión segura de cuenta a usuario local sin borrar archivos",
         stage: "despues",
       },
     ],

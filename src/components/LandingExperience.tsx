@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { DeviceType, ModalityPreference } from "@/lib/whatsapp";
 import { Navbar } from "./Navbar";
 import { HeroSection } from "./HeroSection";
+import { ZoneMapSection } from "./ZoneMapSection";
 import { ServicesSection } from "./ServicesSection";
 import { WhatsAppQuoteBuilder } from "./WhatsAppQuoteBuilder";
 import { BeforeAfterSection } from "./BeforeAfterSection";
@@ -56,6 +57,8 @@ export function LandingExperience() {
 
       <main>
         <HeroSection onJumpToQuote={() => scrollToElement("cotizador")} />
+
+        <ZoneMapSection onJumpToQuote={() => scrollToElement("cotizador")} />
 
         <ServicesSection
           selectedServiceIds={selectedServiceIds}

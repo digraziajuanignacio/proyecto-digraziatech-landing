@@ -48,7 +48,16 @@ export function HeroSection({ onJumpToQuote }: HeroSectionProps) {
               </span>
               <span>
                 Taller en <strong className="font-semibold text-[#141517]">Floresta, CABA</strong>{" "}
-                y soporte remoto
+                y soporte remoto{" "}
+                <span aria-hidden="true" className="mx-1 text-[#c7c4b8]">
+                  ·
+                </span>
+                <a
+                  href="#ubicacion"
+                  className="underline decoration-[#c7c4b8] underline-offset-4 transition hover:text-[#141517] hover:decoration-[#141517]"
+                >
+                  Ver mapa
+                </a>
               </span>
             </div>
 
